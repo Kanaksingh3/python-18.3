@@ -1,0 +1,16 @@
+from tkinter import *
+root = Tk()
+root.geometry('400x300')
+root.title("KANAK")
+def topwin():
+    top = Toplevel()
+    top.geometry('180x100')
+    top.title("Mini KANAK")
+    12 = Label(top, text = "This is a Toplevel Window!")
+    12.pack()
+    top.mainloop()
+1 = Label(root, text = "This is the Root Window!")
+btn = Button(root, text = "Click here to open another window!")
+1.pack()
+btn.pack()
+root.mainloop()
